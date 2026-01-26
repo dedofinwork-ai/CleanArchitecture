@@ -151,7 +151,7 @@ All functionality has been tested and verified:
 ## 📋 How to Run
 
 ### Prerequisites
-- .NET 8.0 SDK
+- **.NET 10.0 SDK** or later
 
 ### Steps
 
@@ -162,24 +162,24 @@ dotnet build
 
 2. **Run API (Terminal 1):**
 ```bash
-dotnet run --project src/Presentation/API/API.csproj --urls "http://localhost:5001" --no-launch-profile
+dotnet run --project src/Presentation/API/API.csproj
 ```
 
 3. **Run Gateway (Terminal 2):**
 ```bash
-dotnet run --project src/Presentation/ApiGateway/ApiGateway.csproj --urls "http://localhost:5000" --no-launch-profile
+dotnet run --project src/Presentation/ApiGateway/ApiGateway.csproj
 ```
 
 4. **Test:**
 ```bash
 # Via Gateway
-curl http://localhost:5000/gateway/products
+curl -k https://localhost:5000/gateway/products
 
 # Direct to API
-curl http://localhost:5001/api/v1/products
+curl -k https://localhost:5001/api/v1/products
 
 # Create product via Gateway
-curl -X POST http://localhost:5000/gateway/products \
+curl -k -X POST https://localhost:5000/gateway/products \
   -H "Content-Type: application/json" \
   -d '{"name":"Test","description":"Test Desc","price":99.99,"stock":10}'
 ```
@@ -210,14 +210,15 @@ curl -X POST http://localhost:5000/gateway/products \
 
 ## 🔧 Technologies Used
 
-- **.NET 8.0** - Latest LTS framework
+- **.NET 10.0** - Latest framework (net10.0)
+- **C# 13** - Latest language features
 - **MediatR 14.0** - CQRS implementation
 - **FluentValidation 12.1** - Input validation
 - **AutoMapper 12.0** - Object mapping
-- **EF Core 8.0** - Data access (In-Memory)
+- **EF Core 10.0** - Data access (In-Memory)
 - **YARP 2.3** - Reverse proxy/API Gateway
-- **Swashbuckle** - Swagger/OpenAPI
-- **ASP.NET Core MVC Versioning** - API versioning
+- **Swashbuckle 10.1** - Swagger/OpenAPI
+- **Asp.Versioning.Mvc 8.1** - API versioning
 
 ## ✨ Key Features
 
