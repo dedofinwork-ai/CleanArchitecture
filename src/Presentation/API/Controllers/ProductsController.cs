@@ -1,5 +1,6 @@
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
+using Asp.Versioning;
 using Application.Products.Commands.CreateProduct;
 using Application.Products.Commands.UpdateProduct;
 using Application.Products.Commands.DeleteProduct;
