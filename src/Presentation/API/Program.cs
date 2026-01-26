@@ -2,7 +2,7 @@ using Application;
 using Infrastructure;
 using Persistence;
 using API.Middleware;
-using Microsoft.AspNetCore.Mvc;
+using Asp.Versioning;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -16,7 +16,8 @@ builder.Services.AddApiVersioning(options =>
     options.DefaultApiVersion = new ApiVersion(1, 0);
     options.AssumeDefaultVersionWhenUnspecified = true;
     options.ReportApiVersions = true;
-});
+})
+.AddMvc();
 
 // Add Swagger
 builder.Services.AddSwaggerGen();

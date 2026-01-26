@@ -1,6 +1,6 @@
 # Clean Architecture API
 
-A complete example of a .NET 8 API implementing Clean Architecture principles with Domain-Driven Design (DDD), CQRS, MediatR, YARP API Gateway, and FluentValidation.
+A complete example of a **.NET 10** API implementing Clean Architecture principles with Domain-Driven Design (DDD), CQRS, MediatR, YARP API Gateway, and FluentValidation.
 
 ## 🏗️ Architecture Overview
 
@@ -37,14 +37,15 @@ CleanArchitectureApi/
 
 ## 🚀 Technology Stack
 
-- **.NET 8.0** - Latest framework
+- **.NET 10.0** - Latest framework (net10.0)
+- **C# 13** - Latest language features
 - **MediatR** - CQRS implementation
 - **FluentValidation** - Command validation
 - **AutoMapper** - Object mapping
 - **Entity Framework Core In-Memory** - Data persistence
 - **YARP** - Reverse proxy for API Gateway
 - **Swagger/OpenAPI** - API documentation
-- **ASP.NET Core MVC Versioning** - API versioning
+- **ASP.NET Core API Versioning** - API versioning
 
 ## 📋 Features
 
@@ -111,7 +112,7 @@ All endpoints are accessible through the gateway with `/gateway` prefix:
 ## 🏃 How to Run
 
 ### Prerequisites
-- .NET 8.0 SDK
+- **.NET 10.0 SDK** or later
 - IDE (Visual Studio 2022, VS Code, or Rider)
 
 ### Build the Solution
